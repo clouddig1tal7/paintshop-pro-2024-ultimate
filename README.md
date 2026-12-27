@@ -62,3 +62,4 @@ Set up your workspace tabs and save it as a workspace preset on day one. I waste
 Paintshop Pro and PSPIMAGE are trademarks of Alludo. This is an independent user write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:04bfa76d50 -->
+
